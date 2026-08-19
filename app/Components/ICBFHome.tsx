@@ -37,8 +37,7 @@ const newsItems: NewsItem[] = [
       es: "Bienestar Familiar activa estrategia de búsqueda y protección de niñas, niños y adolescentes tras el sismo",
       en: "Family Welfare activates search and protection strategy for children and adolescents after the earthquake",
     },
-    image:
-      "https://www.icbf.gov.co/sites/default/files/field/image/2026-08/unidades-movil.jpg",
+    image: "/news-1.jpg",
     category: "National",
   },
   {
@@ -49,8 +48,7 @@ const newsItems: NewsItem[] = [
       es: "Bienestar Familiar lamenta la pérdida de vidas ocasionada por el sismo",
       en: "Family Welfare regrets the loss of lives caused by the earthquake",
     },
-    image:
-      "https://www.icbf.gov.co/sites/default/files/field/image/2026-08/atencion-sismo.jpg",
+    image: "/news-2.jpg",
     category: "National",
   },
   {
@@ -61,8 +59,7 @@ const newsItems: NewsItem[] = [
       es: "Comunicado a la opinión pública",
       en: "Statement to the public",
     },
-    image:
-      "https://www.icbf.gov.co/sites/default/files/field/image/2026-08/regional-meta.jpg",
+    image: "/regional-meta.jpg",
     category: "Regional",
   },
   {
@@ -73,8 +70,7 @@ const newsItems: NewsItem[] = [
       es: "En Vaupés se cierra estrategia «Niñeces hablan de paz y del trabajo infantil»",
       en: "The strategy 'Children speak about peace and child labor' concludes in Vaupés",
     },
-    image:
-      "https://www.icbf.gov.co/sites/default/files/field/image/2026-08/vaupes.jpg",
+    image: "/regional-vaupes.jpg",
     category: "Regional",
   },
 ];
@@ -89,8 +85,7 @@ const programs: ProgramItem[] = [
       es: "Programas orientados al desarrollo integral de niñas y niños.",
       en: "Programs focused on the comprehensive development of children.",
     },
-    image:
-      "https://www.icbf.gov.co/sites/default/files/field/image/primera-infancia.jpg",
+    image: "/program-primera-infancia.jpg",
   },
   {
     title: {
@@ -101,8 +96,7 @@ const programs: ProgramItem[] = [
       es: "Estrategias para garantizar los derechos de niñas, niños y adolescentes.",
       en: "Strategies to guarantee the rights of children and adolescents.",
     },
-    image:
-      "https://www.icbf.gov.co/sites/default/files/field/image/infancia-adolescencia.jpg",
+    image: "/program-infancia-adolescencia.jpg",
   },
   {
     title: {
@@ -113,8 +107,7 @@ const programs: ProgramItem[] = [
       es: "Atención especializada para población que requiere protección.",
       en: "Specialized support for people who require protection.",
     },
-    image:
-      "https://www.icbf.gov.co/sites/default/files/field/image/proteccion-especial.jpg",
+    image: "/program-proteccion-especial.jpg",
   },
   {
     title: {
@@ -125,8 +118,7 @@ const programs: ProgramItem[] = [
       es: "Acciones para promover una alimentación adecuada y saludable.",
       en: "Actions to promote adequate and healthy nutrition.",
     },
-    image:
-      "https://www.icbf.gov.co/sites/default/files/field/image/nutricion.jpg",
+    image: "/program-nutricion.jpg",
   },
   {
     title: {
@@ -137,8 +129,7 @@ const programs: ProgramItem[] = [
       es: "Programas para fortalecer las familias y las comunidades.",
       en: "Programs designed to strengthen families and communities.",
     },
-    image:
-      "https://www.icbf.gov.co/sites/default/files/field/image/familias.jpg",
+    image: "/program-familias-comunidades.jpg",
   },
   {
     title: {
@@ -149,8 +140,7 @@ const programs: ProgramItem[] = [
       es: "Articulación de entidades para garantizar el bienestar familiar.",
       en: "Coordination of institutions to guarantee family welfare.",
     },
-    image:
-      "https://www.icbf.gov.co/sites/default/files/field/image/sistema-bienestar.jpg",
+    image: "/program-sistema-bienestar.jpg",
   },
 ];
 
@@ -294,7 +284,7 @@ export default function ICBFHome() {
             {/* Logo */}
             <div className="flex items-center gap-4">
               <div className="flex h-20 w-20 items-center justify-center rounded-full bg-green-50 text-4xl">
-                🌿
+                <img src="/icbfLogo.png" alt="ICBF Logo" className="h-16 w-16 object-contain" />
               </div>
 
               <div>
@@ -562,6 +552,95 @@ export default function ICBFHome() {
               >
                 {currentText.moreServices}
               </button>
+            </div>
+          </div>
+        </section>
+
+        {/* Media Gallery */}
+        <section className="bg-white py-12">
+          <div className="mx-auto max-w-[1440px] px-6">
+            <div className="mb-8">
+              <p className="text-sm font-semibold uppercase tracking-wider text-[#2f65c5]">
+                ICBF
+              </p>
+
+              <h2 className="mt-2 text-3xl font-bold text-slate-800">
+                Wellbeing Activities
+              </h2>
+            </div>
+
+            <div className="grid gap-8 lg:grid-cols-2">
+              <div className="flex flex-col gap-4">
+                {[
+                  {
+                    id: 1,
+                    src: "/images1.png",
+                    date: "Aug 11, 2026",
+                    title: "Search and protection strategy",
+                  },
+                  {
+                    id: 2,
+                    src: "/images2.png",
+                    date: "Aug 14, 2026",
+                    title: "Public statement",
+                  },
+                  {
+                    id: 3,
+                    src: "/images3.jpg",
+                    date: "Aug 6, 2026",
+                    title: "Violence prevention graduation",
+                  },
+                ].map((item) => (
+                  <div
+                    key={item.id}
+                    className="flex cursor-pointer gap-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:border-[#2f65c5] hover:shadow-md"
+                  >
+                    <div className="h-24 w-32 flex-shrink-0 overflow-hidden rounded-xl bg-slate-100">
+                      <img
+                        src={item.src}
+                        alt={item.title}
+                        className="h-full w-full object-cover"
+                      />
+                    </div>
+
+                    <div className="flex flex-col justify-center">
+                      <span className="text-sm font-semibold text-[#2f65c5]">
+                        {item.date}
+                      </span>
+
+                      <h3 className="mt-1 font-semibold text-slate-800">
+                        {item.title}
+                      </h3>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+                <div className="overflow-hidden rounded-xl bg-slate-100">
+                  <img
+                    src="/video1.png"
+                    alt="Video capture"
+                    className="h-full w-full object-cover"
+                  />
+                </div>
+
+                <div className="mt-4 flex items-center gap-3">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#2f65c5] text-white">
+                    ▶
+                  </span>
+
+                  <div>
+                    <h3 className="font-semibold text-slate-800">
+                      Watch Video
+                    </h3>
+
+                    <p className="text-sm text-slate-500">
+                      Latest institutional video
+                    </p>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </section>

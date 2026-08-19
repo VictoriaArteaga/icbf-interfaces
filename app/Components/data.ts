@@ -28,7 +28,7 @@ export const news: NewsItem[] = [
       es: "El ICBF fortalece las acciones de protección y acompañamiento a las familias afectadas.",
       en: "ICBF strengthens protection and support actions for affected families.",
     },
-    image: "/assets/news-main.png",
+    image: "/news-1.jpg",
   },
   {
     id: 2,
@@ -52,7 +52,7 @@ export const news: NewsItem[] = [
       es: "La institución acompaña a las familias y comunidades afectadas.",
       en: "The institution supports affected families and communities.",
     },
-    image: "/assets/news-secondary.png",
+    image: "/news-2.jpg",
   },
   {
     id: 3,
@@ -76,7 +76,7 @@ export const news: NewsItem[] = [
       es: "Información institucional para la ciudadanía.",
       en: "Institutional information for citizens.",
     },
-    image: "/assets/regional-meta.png",
+    image: "/regional-meta.jpg",
   },
   {
     id: 4,
@@ -100,7 +100,7 @@ export const news: NewsItem[] = [
       es: "Una estrategia orientada a la protección integral de la niñez.",
       en: "A strategy focused on the comprehensive protection of children.",
     },
-    image: "/assets/regional-vaupes.png",
+    image: "/regional-vaupes.jpg",
   },
   {
     id: 5,
@@ -124,7 +124,7 @@ export const news: NewsItem[] = [
       es: "Formación comunitaria para la prevención de diferentes formas de violencia.",
       en: "Community training focused on preventing different forms of violence.",
     },
-    image: "/assets/regional-magdalena.png",
+    image: "/regional-magdalena.jpg",
   },
   {
     id: 6,
@@ -148,7 +148,7 @@ export const news: NewsItem[] = [
       es: "Una herramienta para fortalecer el cuidado familiar y comunitario.",
       en: "A tool to strengthen family and community care.",
     },
-    image: "/assets/regional-bogota.png",
+    image: "/regional-bogota.jpg",
   },
 ];
 
@@ -222,7 +222,7 @@ export const programs: ProgramItem[] = [
       es: "Dirección de Primera Infancia",
       en: "Early Childhood Directorate",
     },
-    image: "/assets/program-infancia.png",
+    image: "/program-primera-infancia.jpg",
   },
   {
     id: 2,
@@ -230,7 +230,7 @@ export const programs: ProgramItem[] = [
       es: "Dirección de Infancias y Adolescencias",
       en: "Childhood and Adolescence Directorate",
     },
-    image: "/assets/program-adolescencia.png",
+    image: "/program-infancia-adolescencia.jpg",
   },
   {
     id: 3,
@@ -238,7 +238,7 @@ export const programs: ProgramItem[] = [
       es: "Dirección de Protección Especial",
       en: "Special Protection Directorate",
     },
-    image: "/assets/program-especial.png",
+    image: "/program-proteccion-especial.jpg",
   },
   {
     id: 4,
@@ -246,7 +246,7 @@ export const programs: ProgramItem[] = [
       es: "Dirección de Nutrición",
       en: "Nutrition Directorate",
     },
-    image: "/assets/program-nutricion.png",
+    image: "/program-nutricion.jpg",
   },
   {
     id: 5,
@@ -254,7 +254,7 @@ export const programs: ProgramItem[] = [
       es: "Dirección de Familias y Comunidades",
       en: "Families and Communities Directorate",
     },
-    image: "/assets/program-familias.png",
+    image: "/program-familias-comunidades.jpg",
   },
   {
     id: 6,
@@ -262,7 +262,7 @@ export const programs: ProgramItem[] = [
       es: "Sistema Nacional de Bienestar Familiar",
       en: "National Family Welfare System",
     },
-    image: "/assets/program-bienestar.png",
+    image: "/program-sistema-bienestar.jpg",
   },
 ];
 

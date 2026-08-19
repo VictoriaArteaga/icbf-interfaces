@@ -11,15 +11,15 @@ interface HeroCarouselProps {
 const slides = [
   {
     id: 1,
-    image: "/assets/hero-main.png",
+    image: "/hero-banner.jpg",
   },
   {
     id: 2,
-    image: "/assets/hero-main.png",
+    image: "/hero-banner.jpg",
   },
   {
     id: 3,
-    image: "/assets/hero-main.png",
+    image: "/hero-banner.jpg",
   },
 ];
 

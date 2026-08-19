@@ -27,7 +27,7 @@ export default function WellbeingSection({
 
             <div className="wellbeing-image">
               <img
-                src="/assets/news-secondary.png"
+                src="/news-2.jpg"
                 alt={t.wellbeing.title}
               />
             </div>
