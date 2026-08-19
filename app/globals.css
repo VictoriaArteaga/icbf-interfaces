@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Estilos generales de la aplicación */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: white;
+  color: #1e293b;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Evita que las imágenes sobresalgan de sus contenedores */
+img {
+  max-width: 100%;
+}
+
+/* Mejora visual de los botones */
+button {
+  cursor: pointer;
+}
+
+/* Mejora la selección de texto */
+::selection {
+  background: #2f65c5;
+  color: white;
+}
